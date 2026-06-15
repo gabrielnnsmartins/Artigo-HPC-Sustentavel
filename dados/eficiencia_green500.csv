@@ -1,0 +1,4 @@
+posicao,sistema,pais,rmax_pflops,potencia_kw,eficiencia_gflops_w,fonte
+1,KAIROS,Franca,3.05,46,73.282,Green500 November 2025
+2,ROMEO-2025,Franca,8.78,124,70.91,Green500 November 2025
+3,Levante GPU Extension,Alemanha,10.12,146,69.43,Green500 November 2025

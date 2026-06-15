@@ -1,0 +1,144 @@
+\documentclass[12pt]{article}
+
+% Este arquivo foi preparado para ser usado no template SBC.
+% No Overleaf, crie um projeto com o template "SBC Conferences Template"
+% e substitua o conteúdo do arquivo principal por este texto.
+
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{array}
+
+\sloppy
+
+\title{Computação de Alto Desempenho Sustentável: Uma Análise sobre Eficiência Energética, Impacto Ambiental e Estratégias de Otimização}
+
+\author{Gabriel Nunes Martins}
+
+\address{Curso de Ciência da Computação\\
+Disciplina de Infraestrutura de Hardware\\
+\email{gabrielnnsmartins@hotmail.com}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+High Performance Computing (HPC) is essential for scientific and industrial applications that require large-scale processing capacity, such as physical simulations, climate modeling, artificial intelligence, bioinformatics, and big data analysis. However, the growth of these infrastructures increases electricity consumption, heat generation, and the demand for efficient cooling systems. This paper discusses sustainable High Performance Computing by analyzing how computational performance and environmental responsibility can be balanced. The study was conducted through an exploratory bibliographic review, considering recent sources on data center energy consumption, supercomputer efficiency metrics, and sustainability strategies applied to HPC systems. The results indicate that sustainable HPC depends on a combination of efficient hardware, accelerators, software optimization, intelligent scheduling, effective cooling, energy measurement, and renewable energy adoption.
+\end{abstract}
+
+\begin{resumo}
+A Computação de Alto Desempenho, conhecida como HPC (\textit{High Performance Computing}), é essencial para aplicações científicas e industriais que exigem grande capacidade de processamento, como simulações físicas, previsão climática, inteligência artificial, bioinformática e análise de grandes volumes de dados. Entretanto, o crescimento dessas infraestruturas aumenta o consumo de energia elétrica, a geração de calor e a necessidade de sistemas de refrigeração eficientes. Este artigo discute a Computação de Alto Desempenho sustentável, analisando como é possível equilibrar desempenho computacional e responsabilidade ambiental. A pesquisa foi conduzida por meio de revisão bibliográfica exploratória, considerando fontes recentes sobre consumo energético de data centers, métricas de eficiência energética e estratégias de sustentabilidade aplicadas a sistemas HPC. Os resultados indicam que a sustentabilidade em HPC depende de uma combinação de fatores: hardware eficiente, uso de aceleradores, otimização de software, escalonamento inteligente, resfriamento adequado, medição de energia e uso de fontes renováveis.
+\end{resumo}
+
+\section{Introdução}
+
+A Computação de Alto Desempenho representa uma das áreas mais importantes da infraestrutura computacional moderna. Ela permite resolver problemas complexos que exigem grande quantidade de processamento, memória, armazenamento e comunicação entre nós computacionais. Sistemas HPC são utilizados em pesquisas científicas, inteligência artificial, modelagem climática, engenharia, medicina, física computacional e diversas outras áreas.
+
+Tradicionalmente, o foco principal da Computação de Alto Desempenho foi aumentar a velocidade de processamento. A eficiência de um sistema era frequentemente associada à quantidade de operações realizadas por segundo. No entanto, com o crescimento dos data centers, dos supercomputadores e das aplicações de inteligência artificial, tornou-se necessário considerar também o custo energético dessas operações.
+
+Esse cenário gera uma questão importante: de que forma é possível manter alto desempenho computacional sem aumentar proporcionalmente o consumo de energia e o impacto ambiental? A resposta envolve o conceito de Computação de Alto Desempenho sustentável, que busca combinar desempenho, eficiência energética e redução de impactos ambientais.
+
+Dados recentes da Agência Internacional de Energia indicam que o consumo global de eletricidade por data centers pode chegar a aproximadamente 945 TWh em 2030, quase o dobro do consumo estimado para 2024 \cite{iea2025energyai}. Isso torna o tema relevante para a Ciência da Computação, pois a sustentabilidade deixa de ser apenas uma preocupação ambiental e passa a ser também um critério técnico de projeto, avaliação e operação de sistemas computacionais.
+
+Dessa forma, este artigo analisa os desafios e estratégias da Computação de Alto Desempenho sustentável, destacando a importância de métricas energéticas, otimização de software, eficiência de hardware e decisões de infraestrutura.
+
+\section{Trabalhos Relacionados}
+
+A discussão sobre sustentabilidade em computação está relacionada ao conceito de \textit{Green Computing}, que busca reduzir o impacto ambiental do uso de tecnologias digitais. Em ambientes de HPC, essa preocupação se manifesta principalmente na tentativa de melhorar a relação entre desempenho e consumo energético.
+
+A Agência Internacional de Energia aponta que a eletricidade consumida por data centers deve crescer de forma acelerada até 2030, impulsionada especialmente por cargas de trabalho de inteligência artificial \cite{iea2025energyai}. Esse crescimento evidencia que a infraestrutura digital precisa ser planejada considerando limites energéticos e ambientais.
+
+Outro trabalho importante para o tema é a lista Green500, que classifica supercomputadores de acordo com a quantidade de desempenho entregue por watt de energia consumido. Diferentemente da TOP500, que prioriza desempenho bruto, a Green500 destaca a eficiência energética dos sistemas. Na edição de novembro de 2025, o sistema KAIROS liderou a lista com eficiência de 73,282 GFlops/Watt \cite{green5002025}.
+
+Pesquisas recentes também apontam que a sustentabilidade em HPC não depende apenas do hardware. Kulkarni et al. analisam medições de consumo energético em sistemas europeus de HPC e destacam a importância de métricas como energia até a solução e tempo até a solução \cite{kulkarni2025energy}. Já Patel, Mahalingam e Patel discutem o impacto ambiental de servidores de inteligência artificial e indicam que resfriamento, localização geográfica e matriz energética influenciam fortemente o impacto ambiental de data centers \cite{patel2026environmental}.
+
+\section{Metodologia}
+
+Este artigo utiliza uma metodologia de revisão bibliográfica exploratória, com análise qualitativa de fontes recentes sobre Computação de Alto Desempenho sustentável, eficiência energética e impacto ambiental de data centers.
+
+A metodologia foi dividida em quatro etapas. Primeiro, foi realizado o levantamento bibliográfico de fontes sobre consumo energético de data centers, métricas de eficiência em supercomputadores e estratégias de sustentabilidade em HPC. Em seguida, foram selecionados conceitos diretamente relacionados ao tema, como desempenho por watt, energia até a solução, resfriamento eficiente, aceleradores e otimização de software. Depois, foi feita uma análise comparativa das estratégias de sustentabilidade, considerando vantagens, limitações e relação com ambientes HPC. Por fim, os achados foram organizados em categorias técnicas para discutir como a sustentabilidade pode ser incorporada ao planejamento e uso de sistemas de alto desempenho.
+
+Como este artigo é individual e sem submissão, a pesquisa não tem o objetivo de apresentar um experimento inédito em larga escala. O foco está na análise teórica e técnica do tema, seguindo uma estrutura científica com problema, objetivos, revisão, metodologia, resultados, discussão e conclusão.
+
+\section{Resultados}
+
+A análise das fontes consultadas permitiu identificar cinco principais dimensões da Computação de Alto Desempenho sustentável: eficiência energética do hardware, otimização de software, uso de aceleradores, infraestrutura de resfriamento e gestão energética.
+
+\subsection{Eficiência energética do hardware}
+
+A eficiência energética do hardware é um dos fatores mais importantes para a sustentabilidade em HPC. Sistemas modernos precisam entregar alto desempenho com menor consumo de energia. Nesse contexto, a métrica desempenho por watt se torna fundamental, pois permite avaliar a quantidade de processamento obtida para cada unidade de energia consumida.
+
+A Tabela~\ref{tab:green500} apresenta uma síntese de dados da lista Green500 de novembro de 2025, destacando sistemas com alta eficiência energética.
+
+\begin{table}[H]
+\centering
+\caption{Exemplos de sistemas eficientes na lista Green500 de novembro de 2025.}
+\label{tab:green500}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.3cm} >{\raggedright\arraybackslash}p{3.5cm} r r}
+\toprule
+Sistema & Local & Rmax (PFlop/s) & Eficiência (GFlops/W) \\
+\midrule
+KAIROS & França & 3,05 & 73,282 \\
+ROMEO-2025 & França & 8,78 & 70,91 \\
+Levante GPU Extension & Alemanha & 10,12 & 69,43 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Esses dados mostram que a avaliação de supercomputadores não deve considerar apenas desempenho bruto, mas também a quantidade de energia necessária para alcançar esse desempenho.
+
+\subsection{Uso de aceleradores}
+
+Aceleradores, como GPUs e arquiteturas especializadas, podem melhorar a eficiência energética em aplicações altamente paralelizáveis. Em tarefas como treinamento de modelos de inteligência artificial, simulações físicas e operações matriciais, o uso adequado de GPUs pode reduzir o tempo de execução e, consequentemente, a energia total consumida.
+
+Entretanto, o uso de aceleradores só é vantajoso quando o software consegue explorar o paralelismo disponível. Caso contrário, o sistema pode consumir mais energia sem entregar ganho proporcional de desempenho.
+
+\subsection{Otimização de software}
+
+A sustentabilidade em HPC também depende do software. Algoritmos ineficientes aumentam o tempo de execução e desperdiçam recursos computacionais. Por isso, práticas como redução de operações desnecessárias, melhor uso de memória cache, paralelização eficiente e uso de bibliotecas otimizadas são fundamentais.
+
+A otimização de software pode reduzir o tempo até a solução e a energia até a solução. Isso significa que um programa mais eficiente não apenas termina mais rápido, mas também consome menos energia durante sua execução.
+
+\subsection{Resfriamento e infraestrutura física}
+
+O resfriamento é outro fator essencial. Sistemas HPC produzem grande quantidade de calor, e manter os equipamentos em temperatura adequada pode exigir grande consumo de energia. Em data centers menos eficientes, a refrigeração pode representar parcela significativa do consumo total.
+
+Estratégias como resfriamento líquido, refrigeração direta no chip, melhor circulação de ar e reaproveitamento de calor podem reduzir o desperdício energético. Dessa forma, a sustentabilidade em HPC não depende apenas dos computadores, mas também do ambiente físico onde eles são instalados.
+
+\subsection{Gestão energética e escalonamento}
+
+A gestão das cargas de trabalho também influencia o consumo energético. Escalonadores inteligentes podem distribuir tarefas de forma mais eficiente, reduzir períodos de ociosidade e priorizar execuções em momentos de menor custo energético ou maior disponibilidade de energia renovável.
+
+Além disso, medir o consumo energético das aplicações é essencial. Sem medição, torna-se difícil identificar gargalos e comparar soluções. Métricas como desempenho por watt e energia até a solução ajudam pesquisadores e administradores a tomar decisões mais sustentáveis.
+
+\section{Discussão}
+
+Os resultados mostram que a Computação de Alto Desempenho sustentável não pode ser resolvida com uma única solução. O problema é multidimensional e envolve decisões em diferentes níveis do sistema computacional.
+
+No nível do hardware, arquiteturas eficientes e aceleradores podem melhorar a relação entre desempenho e consumo. No nível do software, algoritmos otimizados e paralelização adequada reduzem desperdícios. No nível da infraestrutura, sistemas de resfriamento eficientes diminuem o consumo indireto de energia. No nível operacional, escalonamento inteligente e monitoramento energético permitem melhor uso dos recursos disponíveis.
+
+Um ponto importante é que a métrica tradicional de desempenho, baseada apenas em velocidade, precisa ser complementada por métricas energéticas. Em HPC sustentável, não basta perguntar qual sistema é mais rápido. Também é necessário perguntar qual sistema entrega mais desempenho consumindo menos energia.
+
+Essa mudança é especialmente importante no contexto atual da inteligência artificial. O treinamento e a execução de modelos avançados exigem grande quantidade de processamento e aceleradores especializados. Como consequência, a demanda por energia dos data centers tende a crescer. Portanto, estratégias sustentáveis precisam ser consideradas desde o planejamento da infraestrutura até a implementação das aplicações.
+
+Outro aspecto relevante é a relação entre sustentabilidade e localização geográfica. Um mesmo sistema HPC pode ter impacto ambiental diferente dependendo da matriz energética da região e das condições climáticas locais. Data centers instalados em regiões com energia renovável e clima favorável ao resfriamento tendem a apresentar menor impacto ambiental.
+
+Assim, a sustentabilidade em HPC deve ser vista como uma responsabilidade compartilhada entre pesquisadores, desenvolvedores, administradores de infraestrutura, empresas e instituições públicas. Cada decisão técnica pode influenciar o consumo energético final.
+
+\section{Conclusão}
+
+A Computação de Alto Desempenho é essencial para o avanço científico e tecnológico, mas seu crescimento traz desafios relacionados ao consumo de energia, geração de calor e impacto ambiental. Este artigo discutiu a importância da sustentabilidade em HPC e apresentou estratégias para reduzir esses impactos sem comprometer a capacidade de processamento.
+
+A análise mostrou que a sustentabilidade depende de uma combinação de fatores: hardware eficiente, uso adequado de aceleradores, otimização de software, resfriamento eficiente, escalonamento inteligente e uso de métricas energéticas. Além disso, fatores externos, como localização geográfica e matriz energética, também influenciam diretamente o impacto ambiental dos sistemas.
+
+Conclui-se que o futuro da Computação de Alto Desempenho não deve ser guiado apenas pela busca por maior velocidade, mas também pela eficiência energética e pela responsabilidade ambiental. Sistemas HPC sustentáveis devem ser avaliados não apenas pelo quanto conseguem processar, mas pelo quanto conseguem processar com o menor consumo possível de energia.
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}
