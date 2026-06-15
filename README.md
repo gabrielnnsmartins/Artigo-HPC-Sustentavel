@@ -52,7 +52,7 @@ As referências bibliográficas estão em:
 artigo/referencias.bib
 ```
 
-O PDF final, após compilação no Overleaf, deve ser salvo em:
+O PDF final está salvo em:
 
 ```text
 artigo/artigo_hpc_sustentavel.pdf
